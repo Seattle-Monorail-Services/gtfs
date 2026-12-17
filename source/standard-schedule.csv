@@ -1,0 +1,5 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date,hours
+winter2026_MonThu,1,1,1,1,0,0,0,2026-12-17,2027-05-27,07:30-21:00
+winter2026_Fri,0,0,0,0,1,0,0,2026-12-17,2027-05-27,07:30-23:00
+winter2026_Sat,0,0,0,0,0,1,0,2026-12-17,2027-05-27,08:30-23:00
+winter2026_Sun,0,0,0,0,0,0,1,2026-12-17,2027-05-27,08:30-21:00
